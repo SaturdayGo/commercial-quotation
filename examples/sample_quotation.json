@@ -1,0 +1,84 @@
+{
+  "quotation_no": "QT-DEMO-20261224-01",
+  "issue_date": "Dec 24, 2026",
+  "valid_until": "Jan 7, 2027 (14 Days)",
+  "currency": "AUD",
+  "currency_symbol": "A$",
+  "incoterms": "DDP AUSTRALIA",
+  "grand_total_note": "DDP Australia · Shipping & AU GST Included",
+  "seller": {
+    "badge": "DEMO",
+    "name": "Example Auto Lighting Trading Co., Ltd.",
+    "address_lines": [
+      "Room 100, Sample Commercial Building, Main Road,",
+      "Guangzhou, Guangdong, China"
+    ],
+    "contact": "Alex Chen",
+    "phone": "+86 138 0000 0000"
+  },
+  "buyer": {
+    "name": "Sample Buyer",
+    "country": "Australia",
+    "vehicle_application": "Volkswagen Amarok",
+    "address_note": "Recipient street address, suburb/postcode & phone to be confirmed upon order."
+  },
+  "shipping": {
+    "method": "DDP Economy Shipping",
+    "transit_time": "30–48 Business Days",
+    "dispatch": "1–2 Business Days",
+    "eta": "Approx. 6–9 Weeks",
+    "cost": 170.0,
+    "line_label": "DDP Economy Shipping (30–48 bus. days)"
+  },
+  "tax": {
+    "label": "Australian GST (10%)",
+    "rate": 0.1,
+    "amount": 90.0
+  },
+  "items": [
+    {
+      "title": "VW Amarok LED Headlights Assembly",
+      "short_label": "Headlights",
+      "subtitle": "Vehicle Front Lighting (Left & Right Pair)",
+      "material": "PMMA / ABS / PC",
+      "hs_code": "8512.20.1000",
+      "qty": 1,
+      "unit": "Pair",
+      "pieces": 2,
+      "cartons": 1,
+      "unit_price": 459.0,
+      "image": "",
+      "package": {
+        "label": "Package 1",
+        "dimensions": "69 × 32 × 61 cm",
+        "weight_kg": 11.0,
+        "cbm": 0.1347
+      }
+    },
+    {
+      "title": "VW Amarok LED Tail Lights Assembly",
+      "short_label": "Tail Lights",
+      "subtitle": "Vehicle Rear Lighting (Left & Right Pair)",
+      "material": "PMMA / ABS / PC",
+      "hs_code": "8512.20.1000",
+      "qty": 1,
+      "unit": "Pair",
+      "pieces": 2,
+      "cartons": 1,
+      "unit_price": 271.0,
+      "image": "",
+      "package": {
+        "label": "Package 2",
+        "dimensions": "34 × 32 × 46 cm",
+        "weight_kg": 6.0,
+        "cbm": 0.05
+      }
+    }
+  ],
+  "compliance_declaration": "Non-battery goods · Neutral / no trademark on product.",
+  "terms": [
+    "All-Inclusive DDP Quote: Includes door-to-door economy shipping to Australia, customs clearance, and 10% Australian GST.",
+    "Dispatch & Transit: Dispatch within 1–2 business days after confirmation. ETA is an estimate subject to carrier schedules.",
+    "Validity: Valid for 14 days from issue date."
+  ]
+}
